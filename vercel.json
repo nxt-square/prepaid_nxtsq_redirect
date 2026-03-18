@@ -1,0 +1,22 @@
+{
+  "redirects": [
+    {
+      "source": "/tmo",                
+      "destination": "https://shop.nxtsq.com/pages/tmobile-prepaid-jp",
+      "permanent": true
+    },    {
+      "source": "/tmo-ts",                
+      "destination": "https://shop.nxtsq.com/pages/tmobile-prepaid-jp?aff_code=ts",
+      "permanent": true
+    },
+    {
+      "source": "/verizon",                
+      "destination": "https://shop.nxtsq.com/pages/verizon-prepaid-jp",
+      "permanent": true
+    },    {
+      "source": "/verizon-ts",                
+      "destination": "https://shop.nxtsq.com/pages/verizon-prepaid-jp?aff_code=ts",
+      "permanent": true
+    }
+  ]
+}
