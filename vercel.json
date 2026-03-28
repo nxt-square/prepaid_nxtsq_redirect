@@ -4,7 +4,16 @@
       "source": "/tmo",                
       "destination": "https://shop.nxtsq.com/pages/tmobile-prepaid-jp",
       "permanent": true
-    },    {
+    },      {
+      "source": "/tmo-kent",                
+      "destination": "https://shop.nxtsq.com/pages/tmobile-prepaid-jp?aff_code=kent",
+      "permanent": true
+    },
+    {
+      "source": "/verizon-kent",                
+      "destination": "https://shop.nxtsq.com/pages/verizon-prepaid-jp?aff_code=kent",
+      "permanent": true
+    },     {
       "source": "/tmo-ts",                
       "destination": "https://shop.nxtsq.com/pages/tmobile-prepaid-jp?aff_code=ts",
       "permanent": true
